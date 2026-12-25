@@ -4821,3 +4821,19 @@ section {
 .tab[data-tab].cyberware-tab.active {
   display: block;
 }
+
+/* Foundry VTT v14 LUCK / EMP "value / max" row ------------------------------
+ * The row relied on Foundry's old `.flexrow > * { flex: 1 }`. Without it the
+ * full-width inputs wrap and stack vertically; keep them side by side. */
+.actor-sheet .left-pane .actor-stats .actor-stats-of {
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.actor-sheet .left-pane .actor-stats .actor-stats-of .actor-stats-of-min,
+.actor-sheet .left-pane .actor-stats .actor-stats-of .actor-stats-of-max {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.actor-sheet .left-pane .actor-stats .actor-stats-of .actor-stats-of-sep {
+  flex: 0 0 auto;
+}

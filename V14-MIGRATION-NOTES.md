@@ -2,6 +2,10 @@
 
 Target: Foundry Virtual Tabletop **14.359 Stable 1**.
 
+## v14.359.5 (2026-12-26, not upstream)
+
+- **LUCK / EMP stacked**: the "value / max" row of the character sheet wrapped onto two lines because v14 dropped the flex rule CPR relied on. Scoped fix at the end of `main.css` keeps both numbers side by side.
+
 ## v14.359.4 (2026-12-01, not upstream)
 
 - Manifest/download now point to this port's GitHub releases (https://github.com/El1xio/fvtt-cyberpunk-red-core-v14), so Foundry updates come from the port, never from upstream v0.89.1.

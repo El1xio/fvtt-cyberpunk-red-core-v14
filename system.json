@@ -1,5 +1,5 @@
 {
-  "version": "v0.89.1-v14.359.4",
+  "version": "v0.89.1-v14.359.5",
   "flags": {
     "featureVideoURL": ""
   },
@@ -665,7 +665,7 @@
   "background": "systems/cyberpunk-red-core/images/Foundry-Background.webp",
   "url": "https://github.com/El1xio/fvtt-cyberpunk-red-core-v14",
   "manifest": "https://github.com/El1xio/fvtt-cyberpunk-red-core-v14/releases/latest/download/system.json",
-  "download": "https://github.com/El1xio/fvtt-cyberpunk-red-core-v14/releases/download/v0.89.1-v14.359.4/cyberpunk-red-core.zip",
+  "download": "https://github.com/El1xio/fvtt-cyberpunk-red-core-v14/releases/download/v0.89.1-v14.359.5/cyberpunk-red-core.zip",
   "bugs": "https://github.com/El1xio/fvtt-cyberpunk-red-core-v14/issues",
   "license": "GPL v3"
 }
